@@ -3,16 +3,18 @@
 _A small starter for your own AI team in Claude Code: a **Chief of Staff**, a numbered brain, and an optional 3D office you can see. One room for now. You name the office and the Chief during `/setup`; the rest of the team joins when you need it._
 
 ## Install (pick one)
-**Easiest: let Claude do it.** Make an empty folder, open it in Claude Code (desktop app: Code tab → choose folder; or run `claude` inside it) and paste:
+**First, make the folders.** In your home folder, make a `Claude` folder with `My AI Office` and `Projects` inside (not on the Desktop or in Documents, OneDrive, iCloud Drive or Dropbox). Don't make `My AI Brain` yourself: `/setup` makes it.
+
+**Easiest: let Claude do it.** Open the empty `My AI Office` folder in Claude Code (desktop app: Code tab → choose folder; or run `claude` inside it) and paste:
 ```
 Install my AI office in this folder from https://github.com/elronnaranja/O2San-Base-Install (copy every file into this folder, not a subfolder), then run /setup.
 ```
 
-**With a terminal:**
+**With a terminal,** inside your `Claude` folder:
 ```bash
-git clone https://github.com/elronnaranja/O2San-Base-Install my-ai-office
+git clone https://github.com/elronnaranja/O2San-Base-Install "My AI Office"
 ```
-Then open the `my-ai-office` folder in Claude Code and type `/setup`.
+Then open the `My AI Office` folder in Claude Code and type `/setup`.
 
 **Without git:** on the GitHub page press **Code → Download ZIP**, unzip it, open the folder in Claude Code and type `/setup`.
 

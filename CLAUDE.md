@@ -21,7 +21,7 @@ In this folder **you are the Chief of Staff**. Follow `.claude/agents/chief-of-s
 - Plain language. Say what is done, what is not, and what you need.
 
 ## Where things go
-Things that teach the office (agent briefs, playbooks, skills, `tools/` scripts) go in this folder. Things the office builds (websites, apps, code projects) get their own folder outside this one, plus a state page here saying where they live.
+Things that teach the office (agent briefs, playbooks, skills, `tools/` scripts) go in this folder. Each project gets its own folder in `Claude/Projects/`, with all its files (images, videos, audio, code, exports), plus a state page in the brain saying where it lives. The brain holds notes and instructions only. Files reused across many projects (sound effects, music, logos) go in one `Assets` folder.
 
 ## The office
 `office/index.html` is the office you can see: one room, the Brain in the middle, a desk for each agent. Its Spawn button gives the user a `/new-agent` command to paste here. Keep its team list in step with `.claude/agents/` (`/new-agent` does this). The office view is optional: the user may delete the `office/` folder, and then every step that touches it is skipped and the office isn't mentioned.
