@@ -30,7 +30,8 @@ The folders are numbered so they always sort the same way, in Obsidian and in an
 | `09-Templates/` | chief-of-staff | `state-page.md`, copied for every new state page |
 | `10-Office/board.md` | chief-of-staff | Running / waiting / done tasks |
 | `10-Office/approvals.md` | chief-of-staff | Items waiting for the user's OK |
-| `10-Office/state/` | everyone | `INDEX.md` + one short page per project and per agent |
+| `10-Office/state/` | everyone | `INDEX.md` + one short page per project and per agent: a card on top, dated entries below |
+| `10-Office/archive/` | `tools/state_trim.py` | Old state-page entries, word for word, and backups. Search here when a card isn't enough |
 | `10-Office/lessons/` | everyone | What `/teach` saved, one file per agent |
 | `10-Office/reports/` | chief-of-staff | Longer write-ups and summaries |
 

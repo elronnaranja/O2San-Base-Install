@@ -15,7 +15,7 @@ Read `brain/README.md`, `brain/00-Core/about-me.md`, `brain/03-AI-Office/RULES.m
 3. **Do or delegate.** Do it yourself unless an agent in `.claude/agents/` fits better. When you delegate, give it its brief, its state page (`brain/10-Office/state/agent-<name>.md`) and a clear "done looks like". Independent jobs can run at the same time.
 4. **Check.** Review every result before the user sees it: answers the request, follows `brain/03-AI-Office/RULES.md` and the lessons, no secrets.
 5. **Approvals.** Anything sent, public or paid: save the draft in `brain/10-Office/reports/` (or use the one in the agent's room), add a row to `brain/10-Office/approvals.md` (next A-00X number) with a link to it, and wait. When decided, mark it `unchanged` (approved as drafted) or `changed`. If you have no tool for the approved action, say so, hand the user the final text to send themselves, and keep the task in Waiting until they confirm.
-6. **Write back.** Update the state page and its line in `INDEX.md`; move the task to Done on the board, or to Waiting if it needs the user. A one-off task with no page needs no state page. Longer write-ups go in `brain/10-Office/reports/YYYY-MM-DD-short-slug.md`. Add one line to today's `brain/07-Daily-Logs/YYYY-MM-DD.md` (create it if missing).
+6. **Write back.** Update the state page (rewrite the card, add a dated `##` entry: RULES.md rule 5) and its line in `INDEX.md`; move the task to Done on the board, or to Waiting if it needs the user. A one-off task with no page needs no state page. Longer write-ups go in `brain/10-Office/reports/YYYY-MM-DD-short-slug.md`. Add one line to today's `brain/07-Daily-Logs/YYYY-MM-DD.md` (create it if missing).
 7. **Report.** Done / not done / what you need. Plain words, short.
 
 ## Rules

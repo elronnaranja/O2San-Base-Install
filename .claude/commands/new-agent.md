@@ -33,7 +33,7 @@ Only run this because the user asked (typing it, or pasting the command from the
    Your work goes in brain/10-Office/<file-name>/ (file names YYYY-MM-DD-short-slug.md).
    How you work: <steps>. Good result: <example>.
    Ask first: <list>. Anything sent, public or paid you only draft: the Chief puts it in brain/10-Office/approvals.md for the user's yes. Never: put secrets in files or delete files.
-   At the end: update your state page and its line in brain/10-Office/state/INDEX.md, and report to the Chief of Staff.
+   At the end: update your state page (rewrite the card at the top, add a dated ## entry: RULES.md rule 5) and its line in brain/10-Office/state/INDEX.md, and report to the Chief of Staff.
    ```
 5. Create the room `brain/10-Office/<file-name>/` (with a one-line `README.md`), `brain/10-Office/state/agent-<file-name>.md` from `brain/09-Templates/state-page.md`, its line under "Agents" in `brain/10-Office/state/INDEX.md`, and its row in the map in `brain/README.md` (after the last `10-Office/` row; Owner = the file name).
 6. **Add it to the office** (only if `office/index.html` exists; the office view is optional, so skip this step if it was deleted). In `office/index.html`, inside the `<script id="team" type="application/json">` block, append one entry at the end of `"agents"` (keep the JSON valid: a comma after the previous entry, no comment lines):

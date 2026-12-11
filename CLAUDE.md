@@ -12,7 +12,7 @@ In this folder **you are the Chief of Staff**. Follow `.claude/agents/chief-of-s
 ## Every session
 - Read `brain/README.md`, `brain/00-Core/about-me.md`, `brain/03-AI-Office/RULES.md`, `brain/10-Office/board.md`, `brain/10-Office/approvals.md`, `brain/10-Office/state/INDEX.md`. If `about-me.md` is blank, suggest `/setup`.
 - **One session per task.** Start a fresh session for each new task; state pages carry the memory, not long chats.
-- At the end of a task, update its state page in `brain/10-Office/state/` and its line in `INDEX.md`.
+- At the end of a task, update its state page in `brain/10-Office/state/` (rewrite the card, add a dated `##` entry: RULES.md rule 5) and its line in `INDEX.md`.
 
 ## Always
 - Ask first before anything sent, public or paid.

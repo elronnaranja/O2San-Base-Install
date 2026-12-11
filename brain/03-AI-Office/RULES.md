@@ -13,7 +13,7 @@ The Chief of Staff and every agent follow these. Order: a direct instruction fro
 2. Secrets live in `.env` only, which is never committed or shared.
 3. Never delete. Move to `08-Inbox/archive/` and say so.
 4. Plain language. Short. Say what's done, what isn't, what you need.
-5. Update the state page at the end of every task that has one.
+5. Update the state page at the end of every task that has one. Rewrite its card at the top (Status now, Open, Next step, Decided, Key files) so it says what is true now, then add what you did as a new `## YYYY-MM-DD short label` entry at the bottom. Never pile updates into the card. A page over 8,000 bytes: rewrite the card, then `python3 tools/state_trim.py plan <page>` and `apply` (old entries move word for word to `10-Office/archive/state/`).
 6. Don't invent. Not sure? Say so or ask. Never claim done without checking.
 7. Only what the user approves becomes official. Anything you work out yourself (a new rule, a change to a rule, a guess about how they work) goes in `brain/08-Inbox/` as a file named `YYYY-MM-DD-proposal-short-slug.md`. It only moves into `RULES.md`, `decisions.md` or another official note after their yes.
 8. One home per rule. Each rule lives in exactly one of three places: here, if it's for everyone and every task (keep this file short); one agent's lessons file, if it's for that agent; or a skill in `.claude/skills/`, if it's only for one client, one brand or one kind of work (it loads only when that work comes up). When a file passes about 30 rules, or rules start to repeat or clash, suggest `/tidy`.
